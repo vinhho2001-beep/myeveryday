@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Everyday?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" id="stage">
+    <h1 class="title">
+      Will you be my <span class="glow">everyday?</span>
+    </h1>
+
+    <div class="buttons" id="buttonsArea">
+      <button class="btn yes" id="yesBtn">Yes</button>
+      <button class="btn no" id="noBtn" aria-label="No (try catching me)">No</button>
+    </div>
+  </main>
+
+  <!-- Cinema modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-label="Cinema mode">
+    <div class="modalInner">
+      <button class="close" id="closeBtn" aria-label="Close">✕</button>
+
+      <iframe
+        id="ytplayer"
+        class="video"
+        src="https://www.youtube-nocookie.com/embed/XIDus89RiYs?rel=0"
+        title="Cinema"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+
+      <p class="caption">🍿 Cinema mode</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
